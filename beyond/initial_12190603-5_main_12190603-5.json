@@ -1,0 +1,347 @@
+{
+  "downloadType": 2,
+  "downloadData": {
+    "https://beyond.hycdn.cn/6LL0KJuqHBVz33WK/1.7/resource/Android/initial/12190603-5_2mmUPuYz17zBvK5b/files/VFS/1CDDBF1F/DD9A03E024F99902F6E98EF910A824E5.chk": {
+      "patchUrl": "https://beyond.hycdn.cn/6LL0KJuqHBVz33WK/1.7/resource/Android/initial/12190603-5_2mmUPuYz17zBvK5b/files/VFS/1CDDBF1F/DD9A03E024F99902F6E98EF910A824E5.chk",
+      "patchSize": 54238468,
+      "fileId": 2,
+      "path": "1CDDBF1F/DD9A03E024F99902F6E98EF910A824E5.chk",
+      "base": "",
+      "fileName": "74e5cd1b-cf38-4be8-a814-98a5490eb026",
+      "md5": ""
+    },
+    "https://beyond.hycdn.cn/6LL0KJuqHBVz33WK/1.7/resource/Android/initial/12190603-5_2mmUPuYz17zBvK5b/files/VFS/0CE8FA57/0CE8FA57.blc": {
+      "patchUrl": "https://beyond.hycdn.cn/6LL0KJuqHBVz33WK/1.7/resource/Android/initial/12190603-5_2mmUPuYz17zBvK5b/files/VFS/0CE8FA57/0CE8FA57.blc",
+      "patchSize": 134292,
+      "fileId": 8,
+      "path": "0CE8FA57/0CE8FA57.blc",
+      "base": "",
+      "fileName": "7b4e6096-646c-4257-a574-05853a908fa6",
+      "md5": ""
+    },
+    "https://beyond.hycdn.cn/6LL0KJuqHBVz33WK/1.7/resource/Android/initial/12190603-5_2mmUPuYz17zBvK5b/files/VFS/07A1BB91/07A1BB91.blc": {
+      "patchUrl": "https://beyond.hycdn.cn/6LL0KJuqHBVz33WK/1.7/resource/Android/initial/12190603-5_2mmUPuYz17zBvK5b/files/VFS/07A1BB91/07A1BB91.blc",
+      "patchSize": 403,
+      "fileId": 5,
+      "path": "07A1BB91/07A1BB91.blc",
+      "base": "",
+      "fileName": "51d890f7-b087-48c8-b363-facba27795f7",
+      "md5": ""
+    },
+    "https://beyond.hycdn.cn/6LL0KJuqHBVz33WK/1.7/resource/Android/initial/12190603-5_2mmUPuYz17zBvK5b/files/VFS/DAFE52C9/DAFE52C9.blc": {
+      "patchUrl": "https://beyond.hycdn.cn/6LL0KJuqHBVz33WK/1.7/resource/Android/initial/12190603-5_2mmUPuYz17zBvK5b/files/VFS/DAFE52C9/DAFE52C9.blc",
+      "patchSize": 255,
+      "fileId": 3,
+      "path": "DAFE52C9/DAFE52C9.blc",
+      "base": "",
+      "fileName": "2ef02b8d-8544-4cef-bf29-b7a783d654cd",
+      "md5": ""
+    },
+    "https://beyond.hycdn.cn/6LL0KJuqHBVz33WK/1.7/resource/Android/initial/12190603-5_2mmUPuYz17zBvK5b/files/VFS/3C9D9D2D/3C9D9D2D.blc": {
+      "patchUrl": "https://beyond.hycdn.cn/6LL0KJuqHBVz33WK/1.7/resource/Android/initial/12190603-5_2mmUPuYz17zBvK5b/files/VFS/3C9D9D2D/3C9D9D2D.blc",
+      "patchSize": 245,
+      "fileId": 10,
+      "path": "3C9D9D2D/3C9D9D2D.blc",
+      "base": "",
+      "fileName": "857aeebf-3c7d-4e5b-978c-6e7e4d25a283",
+      "md5": ""
+    },
+    "https://beyond.hycdn.cn/6LL0KJuqHBVz33WK/1.7/resource/Android/initial/12190603-5_2mmUPuYz17zBvK5b/files/VFS/1CDDBF1F/1CDDBF1F.blc": {
+      "patchUrl": "https://beyond.hycdn.cn/6LL0KJuqHBVz33WK/1.7/resource/Android/initial/12190603-5_2mmUPuYz17zBvK5b/files/VFS/1CDDBF1F/1CDDBF1F.blc",
+      "patchSize": 240,
+      "fileId": 1,
+      "path": "1CDDBF1F/1CDDBF1F.blc",
+      "base": "",
+      "fileName": "63910295-92c7-46dd-898c-f50b952ea1d4",
+      "md5": ""
+    },
+    "https://beyond.hycdn.cn/6LL0KJuqHBVz33WK/1.7/resource/Android/main/12190603-5_dTN0i9sVkOOw0660/files/VFS/7064D8E2/7064D8E2.blc": {
+      "patchUrl": "https://beyond.hycdn.cn/6LL0KJuqHBVz33WK/1.7/resource/Android/main/12190603-5_dTN0i9sVkOOw0660/files/VFS/7064D8E2/7064D8E2.blc",
+      "patchSize": 32546703,
+      "fileId": 41,
+      "path": "7064D8E2/7064D8E2.blc",
+      "base": "",
+      "fileName": "093a0949-8184-4b8f-bbb8-95c64ce90bb9",
+      "md5": ""
+    },
+    "https://beyond.hycdn.cn/6LL0KJuqHBVz33WK/1.7/resource/Android/main/12190603-5_dTN0i9sVkOOw0660/files/VFS/775A31D1/31060866DFD7A3C7BD77AAC234C9720B.chk": {
+      "patchUrl": "https://beyond.hycdn.cn/6LL0KJuqHBVz33WK/1.7/resource/Android/main/12190603-5_dTN0i9sVkOOw0660/files/VFS/775A31D1/31060866DFD7A3C7BD77AAC234C9720B.chk",
+      "patchSize": 26042197,
+      "fileId": 873,
+      "path": "775A31D1/31060866DFD7A3C7BD77AAC234C9720B.chk",
+      "base": "",
+      "fileName": "5da5bb43-ee98-4710-87c8-9219374bcef2",
+      "md5": ""
+    },
+    "https://beyond.hycdn.cn/6LL0KJuqHBVz33WK/1.7/resource/Android/main/12190603-5_dTN0i9sVkOOw0660/files/VFS/C3442D43/C3442D43.blc": {
+      "patchUrl": "https://beyond.hycdn.cn/6LL0KJuqHBVz33WK/1.7/resource/Android/main/12190603-5_dTN0i9sVkOOw0660/files/VFS/C3442D43/C3442D43.blc",
+      "patchSize": 8746644,
+      "fileId": 1127,
+      "path": "C3442D43/C3442D43.blc",
+      "base": "",
+      "fileName": "c8d55750-aa52-4025-b314-4926a3cbe8bc",
+      "md5": ""
+    },
+    "https://beyond.hycdn.cn/6LL0KJuqHBVz33WK/1.7/resource/Android/main/12190603-5_dTN0i9sVkOOw0660/files/VFS/F84BF5E6/F84BF5E6.blc": {
+      "patchUrl": "https://beyond.hycdn.cn/6LL0KJuqHBVz33WK/1.7/resource/Android/main/12190603-5_dTN0i9sVkOOw0660/files/VFS/F84BF5E6/F84BF5E6.blc",
+      "patchSize": 7683275,
+      "fileId": 1271,
+      "path": "F84BF5E6/F84BF5E6.blc",
+      "base": "",
+      "fileName": "d8a3b5de-2340-426b-bd65-4a8ea72206c7",
+      "md5": ""
+    },
+    "https://beyond.hycdn.cn/6LL0KJuqHBVz33WK/1.7/resource/Android/main/12190603-5_dTN0i9sVkOOw0660/files/VFS/775A31D1/775A31D1.blc": {
+      "patchUrl": "https://beyond.hycdn.cn/6LL0KJuqHBVz33WK/1.7/resource/Android/main/12190603-5_dTN0i9sVkOOw0660/files/VFS/775A31D1/775A31D1.blc",
+      "patchSize": 7129685,
+      "fileId": 840,
+      "path": "775A31D1/775A31D1.blc",
+      "base": "",
+      "fileName": "fc9dac99-8908-4048-914c-3e1f3e8aae9a",
+      "md5": ""
+    },
+    "https://beyond.hycdn.cn/6LL0KJuqHBVz33WK/1.7/resource/Android/main/12190603-5_dTN0i9sVkOOw0660/files/VFS/C7602E1B/C7602E1B.blc": {
+      "patchUrl": "https://beyond.hycdn.cn/6LL0KJuqHBVz33WK/1.7/resource/Android/main/12190603-5_dTN0i9sVkOOw0660/files/VFS/C7602E1B/C7602E1B.blc",
+      "patchSize": 2967014,
+      "fileId": 30,
+      "path": "C7602E1B/C7602E1B.blc",
+      "base": "",
+      "fileName": "11fc51d3-24cd-47ec-89d1-aa6d3e37c13b",
+      "md5": ""
+    },
+    "https://beyond.hycdn.cn/6LL0KJuqHBVz33WK/1.7/resource/Android/main/12190603-5_dTN0i9sVkOOw0660/files/VFS/9F9F1488/9F9F1488.blc": {
+      "patchUrl": "https://beyond.hycdn.cn/6LL0KJuqHBVz33WK/1.7/resource/Android/main/12190603-5_dTN0i9sVkOOw0660/files/VFS/9F9F1488/9F9F1488.blc",
+      "patchSize": 2944359,
+      "fileId": 27,
+      "path": "9F9F1488/9F9F1488.blc",
+      "base": "",
+      "fileName": "27808a72-38d7-4bd4-b631-51eb050ef399",
+      "md5": ""
+    },
+    "https://beyond.hycdn.cn/6LL0KJuqHBVz33WK/1.7/resource/Android/main/12190603-5_dTN0i9sVkOOw0660/files/VFS/D3007764/D3007764.blc": {
+      "patchUrl": "https://beyond.hycdn.cn/6LL0KJuqHBVz33WK/1.7/resource/Android/main/12190603-5_dTN0i9sVkOOw0660/files/VFS/D3007764/D3007764.blc",
+      "patchSize": 2943783,
+      "fileId": 24,
+      "path": "D3007764/D3007764.blc",
+      "base": "",
+      "fileName": "77bba13b-f3f2-4540-a732-0cc765d23908",
+      "md5": ""
+    },
+    "https://beyond.hycdn.cn/6LL0KJuqHBVz33WK/1.7/resource/Android/main/12190603-5_dTN0i9sVkOOw0660/files/VFS/F6DCF266/F6DCF266.blc": {
+      "patchUrl": "https://beyond.hycdn.cn/6LL0KJuqHBVz33WK/1.7/resource/Android/main/12190603-5_dTN0i9sVkOOw0660/files/VFS/F6DCF266/F6DCF266.blc",
+      "patchSize": 2922338,
+      "fileId": 33,
+      "path": "F6DCF266/F6DCF266.blc",
+      "base": "",
+      "fileName": "683a389b-7c36-4bf3-9e06-df247ff23c03",
+      "md5": ""
+    },
+    "https://beyond.hycdn.cn/6LL0KJuqHBVz33WK/1.7/resource/Android/main/12190603-5_dTN0i9sVkOOw0660/files/Patch/diff_12190603-5_12153128-3/7064D8E2_0E6CE2C159D3EE653A91D2065F5617D8.chk_patch": {
+      "patchUrl": "https://beyond.hycdn.cn/6LL0KJuqHBVz33WK/1.7/resource/Android/main/12190603-5_dTN0i9sVkOOw0660/files/Patch/diff_12190603-5_12153128-3/7064D8E2_0E6CE2C159D3EE653A91D2065F5617D8.chk_patch",
+      "patchSize": 875947,
+      "fileId": 48,
+      "path": "7064D8E2/0E6CE2C159D3EE653A91D2065F5617D8.chk",
+      "base": "/storage/emulated/0/Android/data/com.hypergryph.endfield/files/VFS/7064D8E2/E3438A0F32A2A89E63A8E79387E17239.chk",
+      "fileName": "ae6d2712-0cfa-4a64-8f33-aa19056755ca",
+      "md5": ""
+    },
+    "https://beyond.hycdn.cn/6LL0KJuqHBVz33WK/1.7/resource/Android/main/12190603-5_dTN0i9sVkOOw0660/files/VFS/23D53F5D/23D53F5D.blc": {
+      "patchUrl": "https://beyond.hycdn.cn/6LL0KJuqHBVz33WK/1.7/resource/Android/main/12190603-5_dTN0i9sVkOOw0660/files/VFS/23D53F5D/23D53F5D.blc",
+      "patchSize": 423275,
+      "fileId": 1213,
+      "path": "23D53F5D/23D53F5D.blc",
+      "base": "",
+      "fileName": "f3ec9a09-aaf8-48ae-8809-e8457016ca94",
+      "md5": ""
+    },
+    "https://beyond.hycdn.cn/6LL0KJuqHBVz33WK/1.7/resource/Android/main/12190603-5_dTN0i9sVkOOw0660/files/VFS/19E3AE45/19E3AE45.blc": {
+      "patchUrl": "https://beyond.hycdn.cn/6LL0KJuqHBVz33WK/1.7/resource/Android/main/12190603-5_dTN0i9sVkOOw0660/files/VFS/19E3AE45/19E3AE45.blc",
+      "patchSize": 215005,
+      "fileId": 985,
+      "path": "19E3AE45/19E3AE45.blc",
+      "base": "",
+      "fileName": "49816854-380b-48f8-ae17-8e3947d27f6c",
+      "md5": ""
+    },
+    "https://beyond.hycdn.cn/6LL0KJuqHBVz33WK/1.7/resource/Android/main/12190603-5_dTN0i9sVkOOw0660/files/VFS/55FC21C6/55FC21C6.blc": {
+      "patchUrl": "https://beyond.hycdn.cn/6LL0KJuqHBVz33WK/1.7/resource/Android/main/12190603-5_dTN0i9sVkOOw0660/files/VFS/55FC21C6/55FC21C6.blc",
+      "patchSize": 140759,
+      "fileId": 91,
+      "path": "55FC21C6/55FC21C6.blc",
+      "base": "",
+      "fileName": "998037d1-7bbe-4d0e-a957-a4cf1fce0392",
+      "md5": ""
+    },
+    "https://beyond.hycdn.cn/6LL0KJuqHBVz33WK/1.7/resource/Android/main/12190603-5_dTN0i9sVkOOw0660/files/Patch/diff_12190603-5_12153128-3/775A31D1_364C95285E77F7A4384F4FA6DB60A405.chk_patch": {
+      "patchUrl": "https://beyond.hycdn.cn/6LL0KJuqHBVz33WK/1.7/resource/Android/main/12190603-5_dTN0i9sVkOOw0660/files/Patch/diff_12190603-5_12153128-3/775A31D1_364C95285E77F7A4384F4FA6DB60A405.chk_patch",
+      "patchSize": 103584,
+      "fileId": 877,
+      "path": "775A31D1/364C95285E77F7A4384F4FA6DB60A405.chk",
+      "base": "/storage/emulated/0/Android/data/com.hypergryph.endfield/files/VFS/775A31D1/24F397AD2D916C94C772B54AC06CE344.chk",
+      "fileName": "32346063-a827-4704-9ea9-221337d0e383",
+      "md5": ""
+    },
+    "https://beyond.hycdn.cn/6LL0KJuqHBVz33WK/1.7/resource/Android/main/12190603-5_dTN0i9sVkOOw0660/files/VFS/42A8FCA6/42A8FCA6.blc": {
+      "patchUrl": "https://beyond.hycdn.cn/6LL0KJuqHBVz33WK/1.7/resource/Android/main/12190603-5_dTN0i9sVkOOw0660/files/VFS/42A8FCA6/42A8FCA6.blc",
+      "patchSize": 97895,
+      "fileId": 987,
+      "path": "42A8FCA6/42A8FCA6.blc",
+      "base": "",
+      "fileName": "3e483573-7b6d-4b85-81b4-ea1caea8467c",
+      "md5": ""
+    },
+    "https://beyond.hycdn.cn/6LL0KJuqHBVz33WK/1.7/resource/Android/main/12190603-5_dTN0i9sVkOOw0660/files/VFS/A63D7E6A/A63D7E6A.blc": {
+      "patchUrl": "https://beyond.hycdn.cn/6LL0KJuqHBVz33WK/1.7/resource/Android/main/12190603-5_dTN0i9sVkOOw0660/files/VFS/A63D7E6A/A63D7E6A.blc",
+      "patchSize": 36361,
+      "fileId": 1056,
+      "path": "A63D7E6A/A63D7E6A.blc",
+      "base": "",
+      "fileName": "39ea0e54-b054-4fb2-9a52-1cebb40b1b90",
+      "md5": ""
+    },
+    "https://beyond.hycdn.cn/6LL0KJuqHBVz33WK/1.7/resource/Android/main/12190603-5_dTN0i9sVkOOw0660/files/Patch/diff_12190603-5_12153128-3/775A31D1_960105800DA25FB1D39AB857DB5D28D7.chk_patch": {
+      "patchUrl": "https://beyond.hycdn.cn/6LL0KJuqHBVz33WK/1.7/resource/Android/main/12190603-5_dTN0i9sVkOOw0660/files/Patch/diff_12190603-5_12153128-3/775A31D1_960105800DA25FB1D39AB857DB5D28D7.chk_patch",
+      "patchSize": 13467,
+      "fileId": 934,
+      "path": "775A31D1/960105800DA25FB1D39AB857DB5D28D7.chk",
+      "base": "/storage/emulated/0/Android/data/com.hypergryph.endfield/files/VFS/775A31D1/4BAE1A7FB5ED33873E9F5EAFBC9FBECC.chk",
+      "fileName": "84ddb268-1130-4cd9-91e3-8182b22b9895",
+      "md5": ""
+    },
+    "https://beyond.hycdn.cn/6LL0KJuqHBVz33WK/1.7/resource/Android/main/12190603-5_dTN0i9sVkOOw0660/files/Patch/diff_12190603-5_12153128-3/775A31D1_0FED56E124A2E9299B5207F34C97B48A.chk_patch": {
+      "patchUrl": "https://beyond.hycdn.cn/6LL0KJuqHBVz33WK/1.7/resource/Android/main/12190603-5_dTN0i9sVkOOw0660/files/Patch/diff_12190603-5_12153128-3/775A31D1_0FED56E124A2E9299B5207F34C97B48A.chk_patch",
+      "patchSize": 6388,
+      "fileId": 851,
+      "path": "775A31D1/0FED56E124A2E9299B5207F34C97B48A.chk",
+      "base": "/storage/emulated/0/Android/data/com.hypergryph.endfield/files/VFS/775A31D1/C8CBAC8F6BE47A8D7045B167AA332873.chk",
+      "fileName": "a15143cf-3981-4c5f-8248-72f59ce9baef",
+      "md5": ""
+    },
+    "https://beyond.hycdn.cn/6LL0KJuqHBVz33WK/1.7/resource/Android/main/12190603-5_dTN0i9sVkOOw0660/files/Patch/diff_12190603-5_12153128-3/42A8FCA6_1321CFC3EA8DABF7E4CADB2E214DC42D.chk_patch": {
+      "patchUrl": "https://beyond.hycdn.cn/6LL0KJuqHBVz33WK/1.7/resource/Android/main/12190603-5_dTN0i9sVkOOw0660/files/Patch/diff_12190603-5_12153128-3/42A8FCA6_1321CFC3EA8DABF7E4CADB2E214DC42D.chk_patch",
+      "patchSize": 2531,
+      "fileId": 996,
+      "path": "42A8FCA6/1321CFC3EA8DABF7E4CADB2E214DC42D.chk",
+      "base": "/storage/emulated/0/Android/data/com.hypergryph.endfield/files/VFS/42A8FCA6/464A15F76B5FA196B696C48AFED35327.chk",
+      "fileName": "d1377402-f81b-40d3-b363-251d0c91d077",
+      "md5": ""
+    },
+    "https://beyond.hycdn.cn/6LL0KJuqHBVz33WK/1.7/resource/Android/main/12190603-5_dTN0i9sVkOOw0660/files/VFS/24ED34CF/24ED34CF.blc": {
+      "patchUrl": "https://beyond.hycdn.cn/6LL0KJuqHBVz33WK/1.7/resource/Android/main/12190603-5_dTN0i9sVkOOw0660/files/VFS/24ED34CF/24ED34CF.blc",
+      "patchSize": 1070,
+      "fileId": 1,
+      "path": "24ED34CF/24ED34CF.blc",
+      "base": "",
+      "fileName": "4464c5ed-dae1-4ea8-b34d-f78bd71dc2b3",
+      "md5": ""
+    },
+    "https://beyond.hycdn.cn/6LL0KJuqHBVz33WK/1.7/resource/Android/main/12190603-5_dTN0i9sVkOOw0660/files/VFS/F151B649/F151B649.blc": {
+      "patchUrl": "https://beyond.hycdn.cn/6LL0KJuqHBVz33WK/1.7/resource/Android/main/12190603-5_dTN0i9sVkOOw0660/files/VFS/F151B649/F151B649.blc",
+      "patchSize": 744,
+      "fileId": 36,
+      "path": "F151B649/F151B649.blc",
+      "base": "",
+      "fileName": "efef81b7-a5e5-49d1-ab59-ad4ba52133b8",
+      "md5": ""
+    },
+    "https://beyond.hycdn.cn/6LL0KJuqHBVz33WK/1.7/resource/Android/main/12190603-5_dTN0i9sVkOOw0660/files/Patch/diff_12190603-5_12153128-3/775A31D1_8B7005697F4CE2C0591081AFBAEB3889.chk_patch": {
+      "patchUrl": "https://beyond.hycdn.cn/6LL0KJuqHBVz33WK/1.7/resource/Android/main/12190603-5_dTN0i9sVkOOw0660/files/Patch/diff_12190603-5_12153128-3/775A31D1_8B7005697F4CE2C0591081AFBAEB3889.chk_patch",
+      "patchSize": 642,
+      "fileId": 927,
+      "path": "775A31D1/8B7005697F4CE2C0591081AFBAEB3889.chk",
+      "base": "/storage/emulated/0/Android/data/com.hypergryph.endfield/files/VFS/775A31D1/98225B9184B0C96D3B4E2FFB4A0A164A.chk",
+      "fileName": "119a3f66-4030-4336-b87d-12acc35ab7ff",
+      "md5": ""
+    },
+    "https://beyond.hycdn.cn/6LL0KJuqHBVz33WK/1.7/resource/Android/main/12190603-5_dTN0i9sVkOOw0660/files/VFS/F668D4EE/F668D4EE.blc": {
+      "patchUrl": "https://beyond.hycdn.cn/6LL0KJuqHBVz33WK/1.7/resource/Android/main/12190603-5_dTN0i9sVkOOw0660/files/VFS/F668D4EE/F668D4EE.blc",
+      "patchSize": 617,
+      "fileId": 16,
+      "path": "F668D4EE/F668D4EE.blc",
+      "base": "",
+      "fileName": "578ab4cf-784f-4085-bf8c-ce8809e7d31b",
+      "md5": ""
+    },
+    "https://beyond.hycdn.cn/6LL0KJuqHBVz33WK/1.7/resource/Android/main/12190603-5_dTN0i9sVkOOw0660/files/VFS/E1E7D7CE/E1E7D7CE.blc": {
+      "patchUrl": "https://beyond.hycdn.cn/6LL0KJuqHBVz33WK/1.7/resource/Android/main/12190603-5_dTN0i9sVkOOw0660/files/VFS/E1E7D7CE/E1E7D7CE.blc",
+      "patchSize": 610,
+      "fileId": 8,
+      "path": "E1E7D7CE/E1E7D7CE.blc",
+      "base": "",
+      "fileName": "a8954663-67f1-42ab-9bba-13524073e243",
+      "md5": ""
+    },
+    "https://beyond.hycdn.cn/6LL0KJuqHBVz33WK/1.7/resource/Android/main/12190603-5_dTN0i9sVkOOw0660/files/VFS/A31457D0/A31457D0.blc": {
+      "patchUrl": "https://beyond.hycdn.cn/6LL0KJuqHBVz33WK/1.7/resource/Android/main/12190603-5_dTN0i9sVkOOw0660/files/VFS/A31457D0/A31457D0.blc",
+      "patchSize": 610,
+      "fileId": 12,
+      "path": "A31457D0/A31457D0.blc",
+      "base": "",
+      "fileName": "73163ef0-cb84-4849-ab71-b89f441fd8e2",
+      "md5": ""
+    },
+    "https://beyond.hycdn.cn/6LL0KJuqHBVz33WK/1.7/resource/Android/main/12190603-5_dTN0i9sVkOOw0660/files/VFS/E9D31017/E9D31017.blc": {
+      "patchUrl": "https://beyond.hycdn.cn/6LL0KJuqHBVz33WK/1.7/resource/Android/main/12190603-5_dTN0i9sVkOOw0660/files/VFS/E9D31017/E9D31017.blc",
+      "patchSize": 603,
+      "fileId": 20,
+      "path": "E9D31017/E9D31017.blc",
+      "base": "",
+      "fileName": "c6d08738-d4ee-4c77-ac63-303087ebd715",
+      "md5": ""
+    },
+    "https://beyond.hycdn.cn/6LL0KJuqHBVz33WK/1.7/resource/Android/main/12190603-5_dTN0i9sVkOOw0660/files/VFS/D6E622F7/D6E622F7.blc": {
+      "patchUrl": "https://beyond.hycdn.cn/6LL0KJuqHBVz33WK/1.7/resource/Android/main/12190603-5_dTN0i9sVkOOw0660/files/VFS/D6E622F7/D6E622F7.blc",
+      "patchSize": 447,
+      "fileId": 1269,
+      "path": "D6E622F7/D6E622F7.blc",
+      "base": "",
+      "fileName": "3a57e07f-0ef1-4e51-a974-4450839954be",
+      "md5": ""
+    },
+    "https://beyond.hycdn.cn/6LL0KJuqHBVz33WK/1.7/resource/Android/main/12190603-5_dTN0i9sVkOOw0660/files/Patch/diff_12190603-5_12153128-3/775A31D1_379C3E13B4BF624C1CE0FE4D45EA7630.chk_patch": {
+      "patchUrl": "https://beyond.hycdn.cn/6LL0KJuqHBVz33WK/1.7/resource/Android/main/12190603-5_dTN0i9sVkOOw0660/files/Patch/diff_12190603-5_12153128-3/775A31D1_379C3E13B4BF624C1CE0FE4D45EA7630.chk_patch",
+      "patchSize": 266,
+      "fileId": 879,
+      "path": "775A31D1/379C3E13B4BF624C1CE0FE4D45EA7630.chk",
+      "base": "/storage/emulated/0/Android/data/com.hypergryph.endfield/files/VFS/775A31D1/2D7DE8A9F48BF0ACBD7F6E8FABE4BA39.chk",
+      "fileName": "15c2963b-b4f2-4719-a03a-77c1cc74c13f",
+      "md5": ""
+    },
+    "https://beyond.hycdn.cn/6LL0KJuqHBVz33WK/1.7/resource/Android/main/12190603-5_dTN0i9sVkOOw0660/files/Patch/diff_12190603-5_12153128-3/775A31D1_4C36FC21FBDA203ACA7A1E041A07F6CC.chk_patch": {
+      "patchUrl": "https://beyond.hycdn.cn/6LL0KJuqHBVz33WK/1.7/resource/Android/main/12190603-5_dTN0i9sVkOOw0660/files/Patch/diff_12190603-5_12153128-3/775A31D1_4C36FC21FBDA203ACA7A1E041A07F6CC.chk_patch",
+      "patchSize": 208,
+      "fileId": 884,
+      "path": "775A31D1/4C36FC21FBDA203ACA7A1E041A07F6CC.chk",
+      "base": "/storage/emulated/0/Android/data/com.hypergryph.endfield/files/VFS/775A31D1/EB5388BAD456770005C616CDCE7AC601.chk",
+      "fileName": "02088d32-ac6a-4afb-839b-6ad190faa6d8",
+      "md5": ""
+    },
+    "https://beyond.hycdn.cn/6LL0KJuqHBVz33WK/1.7/resource/Android/main/12190603-5_dTN0i9sVkOOw0660/files/VFS/11A48078/11A48078.blc": {
+      "patchUrl": "https://beyond.hycdn.cn/6LL0KJuqHBVz33WK/1.7/resource/Android/main/12190603-5_dTN0i9sVkOOw0660/files/VFS/11A48078/11A48078.blc",
+      "patchSize": 74,
+      "fileId": 1302,
+      "path": "11A48078/11A48078.blc",
+      "base": "",
+      "fileName": "2cb02801-cbd7-4548-be27-ae97a66af9a6",
+      "md5": ""
+    },
+    "https://beyond.hycdn.cn/6LL0KJuqHBVz33WK/1.7/resource/Android/main/12190603-5_dTN0i9sVkOOw0660/files/Patch/diff_12190603-5_12153128-3/775A31D1_7A04B82B3A5F3C16814DFC0B8EF7D4D6.chk_patch": {
+      "patchUrl": "https://beyond.hycdn.cn/6LL0KJuqHBVz33WK/1.7/resource/Android/main/12190603-5_dTN0i9sVkOOw0660/files/Patch/diff_12190603-5_12153128-3/775A31D1_7A04B82B3A5F3C16814DFC0B8EF7D4D6.chk_patch",
+      "patchSize": 56,
+      "fileId": 914,
+      "path": "775A31D1/7A04B82B3A5F3C16814DFC0B8EF7D4D6.chk",
+      "base": "/storage/emulated/0/Android/data/com.hypergryph.endfield/files/VFS/775A31D1/C40369F1723A9C084ACA8FDFCE26A4EF.chk",
+      "fileName": "f8399632-3bd5-4c2b-ae19-79b3aa08a94f",
+      "md5": ""
+    },
+    "https://beyond.hycdn.cn/6LL0KJuqHBVz33WK/1.7/resource/Android/main/12190603-5_dTN0i9sVkOOw0660/files/Patch/diff_12190603-5_12153128-3/775A31D1_0A8B194533F39B5637FC05B1CB3C05B9.chk_patch": {
+      "patchUrl": "https://beyond.hycdn.cn/6LL0KJuqHBVz33WK/1.7/resource/Android/main/12190603-5_dTN0i9sVkOOw0660/files/Patch/diff_12190603-5_12153128-3/775A31D1_0A8B194533F39B5637FC05B1CB3C05B9.chk_patch",
+      "patchSize": 42,
+      "fileId": 849,
+      "path": "775A31D1/0A8B194533F39B5637FC05B1CB3C05B9.chk",
+      "base": "/storage/emulated/0/Android/data/com.hypergryph.endfield/files/VFS/775A31D1/9E0A4CAF347D17FDF107ECEC176C2DB3.chk",
+      "fileName": "f2be5541-8b85-44a8-87ba-83104cc2472d",
+      "md5": ""
+    }
+  }
+}
