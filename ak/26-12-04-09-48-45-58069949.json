@@ -1,0 +1,887 @@
+{
+  "downloadType": 0,
+  "downloadData": {
+    "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-04-09-48-45-58069949/76722be3c44e2ce96db2c070c1e54673.dat": {
+      "url": "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-04-09-48-45-58069949/76722be3c44e2ce96db2c070c1e54673.dat",
+      "size": 3859599,
+      "fileId": 1,
+      "fileName": "650f37ce-2084-4fbc-8144-4485a18baa33",
+      "path": ""
+    },
+    "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-04-09-48-45-58069949/anon_1219fbf8b53291c810552108f30d421e.dat": {
+      "url": "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-04-09-48-45-58069949/anon_1219fbf8b53291c810552108f30d421e.dat",
+      "size": 1315076,
+      "fileId": 2761,
+      "fileName": "8db56e8b-2d9c-4d4c-8552-9ea83005691b",
+      "path": ""
+    },
+    "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-04-09-48-45-58069949/anon_21d8c7e1a969bb6d33fa5d85f156245f.dat": {
+      "url": "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-04-09-48-45-58069949/anon_21d8c7e1a969bb6d33fa5d85f156245f.dat",
+      "size": 540961,
+      "fileId": 2704,
+      "fileName": "c6465083-c7f8-4937-bb67-a0a55222593d",
+      "path": ""
+    },
+    "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-04-09-48-45-58069949/anon_dd7d42d84f6595d1099d18ff64dd01bf.dat": {
+      "url": "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-04-09-48-45-58069949/anon_dd7d42d84f6595d1099d18ff64dd01bf.dat",
+      "size": 95323,
+      "fileId": 2721,
+      "fileName": "6723a24f-72e2-4aef-8e12-5812389a37ac",
+      "path": ""
+    },
+    "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-04-09-48-45-58069949/anon_34df7772d6e7687c5cd2bd187dd61b25.dat": {
+      "url": "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-04-09-48-45-58069949/anon_34df7772d6e7687c5cd2bd187dd61b25.dat",
+      "size": 13483102,
+      "fileId": 6169,
+      "fileName": "bb8d2ca2-d8c1-4064-828b-ee2bd5748c60",
+      "path": ""
+    },
+    "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-04-09-48-45-58069949/arts_dynchars_char_1001_amiya2_sale__16.dat": {
+      "url": "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-04-09-48-45-58069949/arts_dynchars_char_1001_amiya2_sale__16.dat",
+      "size": 13254215,
+      "fileId": 3920,
+      "fileName": "4ac5f25d-043f-444e-b94a-1cd807823f45",
+      "path": ""
+    },
+    "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-04-09-48-45-58069949/audio_sound_beta_2_ambience.693fe0.dat": {
+      "url": "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-04-09-48-45-58069949/audio_sound_beta_2_ambience.693fe0.dat",
+      "size": 12593925,
+      "fileId": 7217,
+      "fileName": "867fe052-8249-4119-98e0-f43cdab73ffd",
+      "path": ""
+    },
+    "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-04-09-48-45-58069949/refs_fx_texture_flow.e175fe.dat": {
+      "url": "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-04-09-48-45-58069949/refs_fx_texture_flow.e175fe.dat",
+      "size": 11616632,
+      "fileId": 16014,
+      "fileName": "b663e31b-0c68-4d68-b846-dc490daeeb92",
+      "path": ""
+    },
+    "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-04-09-48-45-58069949/ui_skin_groups.1223ba.dat": {
+      "url": "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-04-09-48-45-58069949/ui_skin_groups.1223ba.dat",
+      "size": 7658018,
+      "fileId": 2955,
+      "fileName": "1b0699f6-3e3d-4758-b7ef-5c386e683159",
+      "path": ""
+    },
+    "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-04-09-48-45-58069949/activity_[uc]act47sre.ee81b7.dat": {
+      "url": "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-04-09-48-45-58069949/activity_[uc]act47sre.ee81b7.dat",
+      "size": 6850015,
+      "fileId": 3026,
+      "fileName": "97dcf766-0ae3-428b-b5b4-723de48f7f7b",
+      "path": ""
+    },
+    "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-04-09-48-45-58069949/spritepack_ui_home_act_banner_shop_h2_0.68bb6d.dat": {
+      "url": "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-04-09-48-45-58069949/spritepack_ui_home_act_banner_shop_h2_0.68bb6d.dat",
+      "size": 5230235,
+      "fileId": 6667,
+      "fileName": "5f011e8c-368d-4363-ad7d-aba92816bbc0",
+      "path": ""
+    },
+    "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-04-09-48-45-58069949/refs_fx_texture_star.540af2.dat": {
+      "url": "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-04-09-48-45-58069949/refs_fx_texture_star.540af2.dat",
+      "size": 5173741,
+      "fileId": 16011,
+      "fileName": "e50ec854-2b29-4ebb-9a1b-68c1645af6df",
+      "path": ""
+    },
+    "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-04-09-48-45-58069949/battle_prefabs_effects_hsgma2.22014a.dat": {
+      "url": "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-04-09-48-45-58069949/battle_prefabs_effects_hsgma2.22014a.dat",
+      "size": 4309353,
+      "fileId": 5410,
+      "fileName": "9b611c4f-fa39-4c3b-8c7f-c1e9ffcf3234",
+      "path": ""
+    },
+    "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-04-09-48-45-58069949/spritepack_ui_player_avatar_list_h2_0.f08414.dat": {
+      "url": "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-04-09-48-45-58069949/spritepack_ui_player_avatar_list_h2_0.f08414.dat",
+      "size": 4125802,
+      "fileId": 4331,
+      "fileName": "fed1c04c-26f6-460c-ba15-59f92135b2a5",
+      "path": ""
+    },
+    "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-04-09-48-45-58069949/anon_cf3e0503ae9c8c9f579e9a6878bf435f.dat": {
+      "url": "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-04-09-48-45-58069949/anon_cf3e0503ae9c8c9f579e9a6878bf435f.dat",
+      "size": 4113813,
+      "fileId": 10238,
+      "fileName": "187a8224-3935-4476-a394-41e910d58bc6",
+      "path": ""
+    },
+    "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-04-09-48-45-58069949/battle_prefabs_effects_svash2.e5ce86.dat": {
+      "url": "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-04-09-48-45-58069949/battle_prefabs_effects_svash2.e5ce86.dat",
+      "size": 4041061,
+      "fileId": 5668,
+      "fileName": "8d10329f-a9a7-4642-aae4-7924376872ba",
+      "path": ""
+    },
+    "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-04-09-48-45-58069949/pkgrps_btl_pfb_fx_enemy_17.662318.dat": {
+      "url": "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-04-09-48-45-58069949/pkgrps_btl_pfb_fx_enemy_17.662318.dat",
+      "size": 3445943,
+      "fileId": 5317,
+      "fileName": "2a094887-5f55-4896-9b25-14bee43c9997",
+      "path": ""
+    },
+    "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-04-09-48-45-58069949/skinpack_char_4213_skybx.dat": {
+      "url": "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-04-09-48-45-58069949/skinpack_char_4213_skybx.dat",
+      "size": 3163115,
+      "fileId": 3743,
+      "fileName": "111237dd-4285-42a3-a3a8-06f4a7ff91b2",
+      "path": ""
+    },
+    "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-04-09-48-45-58069949/scenes_activities_act47side_level_act47side_ex08_level_act47side_ex08.dat": {
+      "url": "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-04-09-48-45-58069949/scenes_activities_act47side_level_act47side_ex08_level_act47side_ex08.dat",
+      "size": 3026062,
+      "fileId": 11099,
+      "fileName": "f3125b52-8073-42d5-9432-3f41a8f3961c",
+      "path": ""
+    },
+    "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-04-09-48-45-58069949/retro_permanent_sidestory_36_unrealized_realities.5aa228.dat": {
+      "url": "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-04-09-48-45-58069949/retro_permanent_sidestory_36_unrealized_realities.5aa228.dat",
+      "size": 3009053,
+      "fileId": 2803,
+      "fileName": "24fa7c8a-c9a4-4af1-af4c-1e3be208069f",
+      "path": ""
+    },
+    "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-04-09-48-45-58069949/scenes_activities_act47side_level_act47side_04_level_act47side_04.dat": {
+      "url": "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-04-09-48-45-58069949/scenes_activities_act47side_level_act47side_04_level_act47side_04.dat",
+      "size": 2560458,
+      "fileId": 11087,
+      "fileName": "ba0e2304-3299-42e2-928a-08fb868aaa1f",
+      "path": ""
+    },
+    "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-04-09-48-45-58069949/scenes_activities_act47side_level_act47side_ex07_level_act47side_ex07.dat": {
+      "url": "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-04-09-48-45-58069949/scenes_activities_act47side_level_act47side_ex07_level_act47side_ex07.dat",
+      "size": 2486994,
+      "fileId": 11098,
+      "fileName": "18bb831d-21b1-4f24-a599-2f94bd09bfa5",
+      "path": ""
+    },
+    "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-04-09-48-45-58069949/scenes_activities_act47side_level_act47side_08_level_act47side_08.dat": {
+      "url": "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-04-09-48-45-58069949/scenes_activities_act47side_level_act47side_08_level_act47side_08.dat",
+      "size": 2408114,
+      "fileId": 11091,
+      "fileName": "9a3fb07d-4a4d-4bd8-b32d-5d7520ecb809",
+      "path": ""
+    },
+    "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-04-09-48-45-58069949/scenes_activities_act47side_level_act47side_ex06_level_act47side_ex06.dat": {
+      "url": "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-04-09-48-45-58069949/scenes_activities_act47side_level_act47side_ex06_level_act47side_ex06.dat",
+      "size": 2380737,
+      "fileId": 11097,
+      "fileName": "5db475d5-dd9e-40d9-876f-b7097f6a5dfe",
+      "path": ""
+    },
+    "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-04-09-48-45-58069949/scenes_activities_act47side_level_act47side_03_level_act47side_03.dat": {
+      "url": "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-04-09-48-45-58069949/scenes_activities_act47side_level_act47side_03_level_act47side_03.dat",
+      "size": 2185507,
+      "fileId": 11086,
+      "fileName": "7374ce38-a339-4be4-a394-9593d7c99d47",
+      "path": ""
+    },
+    "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-04-09-48-45-58069949/scenes_activities_act47side_level_act47side_ex01_level_act47side_ex01.dat": {
+      "url": "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-04-09-48-45-58069949/scenes_activities_act47side_level_act47side_ex01_level_act47side_ex01.dat",
+      "size": 2180211,
+      "fileId": 11092,
+      "fileName": "6159f125-f0ce-4bf4-bbfe-2b20462c811a",
+      "path": ""
+    },
+    "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-04-09-48-45-58069949/audio_sound_beta_2_music_act47side_m_bat_nstmom.a600ab.dat": {
+      "url": "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-04-09-48-45-58069949/audio_sound_beta_2_music_act47side_m_bat_nstmom.a600ab.dat",
+      "size": 2140781,
+      "fileId": 7581,
+      "fileName": "a06cc439-6111-4fc9-be4b-c61026377be6",
+      "path": ""
+    },
+    "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-04-09-48-45-58069949/scenes_activities_act47side_level_act47side_ex02_level_act47side_ex02.dat": {
+      "url": "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-04-09-48-45-58069949/scenes_activities_act47side_level_act47side_ex02_level_act47side_ex02.dat",
+      "size": 2115559,
+      "fileId": 11093,
+      "fileName": "8b044b8f-109a-4e83-b6a9-76b921c821d9",
+      "path": ""
+    },
+    "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-04-09-48-45-58069949/scenes_activities_act47side_level_act47side_01_level_act47side_01.dat": {
+      "url": "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-04-09-48-45-58069949/scenes_activities_act47side_level_act47side_01_level_act47side_01.dat",
+      "size": 2114086,
+      "fileId": 11084,
+      "fileName": "49e69f9b-7f57-4bcb-b4df-052d1b9715cd",
+      "path": ""
+    },
+    "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-04-09-48-45-58069949/scenes_activities_act47side_level_act47side_06_level_act47side_06.dat": {
+      "url": "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-04-09-48-45-58069949/scenes_activities_act47side_level_act47side_06_level_act47side_06.dat",
+      "size": 2105457,
+      "fileId": 11089,
+      "fileName": "3eead600-50ab-4797-8b12-8ba6706b7b57",
+      "path": ""
+    },
+    "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-04-09-48-45-58069949/scenes_activities_act47side_level_act47side_ex04_level_act47side_ex04.dat": {
+      "url": "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-04-09-48-45-58069949/scenes_activities_act47side_level_act47side_ex04_level_act47side_ex04.dat",
+      "size": 2095780,
+      "fileId": 11095,
+      "fileName": "3d9a7d84-2fda-4c89-aa5e-abf44894a30c",
+      "path": ""
+    },
+    "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-04-09-48-45-58069949/scenes_activities_act47side_level_act47side_ex03_level_act47side_ex03.dat": {
+      "url": "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-04-09-48-45-58069949/scenes_activities_act47side_level_act47side_ex03_level_act47side_ex03.dat",
+      "size": 2087554,
+      "fileId": 11094,
+      "fileName": "8f6ab3a4-f9a7-4c1a-89a1-1a9e4ab00d59",
+      "path": ""
+    },
+    "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-04-09-48-45-58069949/arts_ui_stage_[uc]retroblurback.61f850.dat": {
+      "url": "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-04-09-48-45-58069949/arts_ui_stage_[uc]retroblurback.61f850.dat",
+      "size": 1945946,
+      "fileId": 7194,
+      "fileName": "a18f8889-9a04-4c90-b4c5-eee39043c9bb",
+      "path": ""
+    },
+    "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-04-09-48-45-58069949/refs_fx_texture_color.c72163.dat": {
+      "url": "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-04-09-48-45-58069949/refs_fx_texture_color.c72163.dat",
+      "size": 1941728,
+      "fileId": 16015,
+      "fileName": "b08dfce3-f48d-475e-8817-c551385c6471",
+      "path": ""
+    },
+    "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-04-09-48-45-58069949/scenes_activities_act47side_level_act47side_07_level_act47side_07.dat": {
+      "url": "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-04-09-48-45-58069949/scenes_activities_act47side_level_act47side_07_level_act47side_07.dat",
+      "size": 1933790,
+      "fileId": 11090,
+      "fileName": "9a1c2d31-129e-429a-9655-d564d58fce41",
+      "path": ""
+    },
+    "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-04-09-48-45-58069949/scenes_activities_act47side_level_act47side_ex05_level_act47side_ex05.dat": {
+      "url": "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-04-09-48-45-58069949/scenes_activities_act47side_level_act47side_ex05_level_act47side_ex05.dat",
+      "size": 1919622,
+      "fileId": 11096,
+      "fileName": "ed19dba0-a1c7-4649-879f-b9d2b1ad9209",
+      "path": ""
+    },
+    "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-04-09-48-45-58069949/scenes_activities_act47side_level_act47side_02_level_act47side_02.dat": {
+      "url": "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-04-09-48-45-58069949/scenes_activities_act47side_level_act47side_02_level_act47side_02.dat",
+      "size": 1881182,
+      "fileId": 11085,
+      "fileName": "19a16c1a-9719-4c73-8d23-a073d60abb46",
+      "path": ""
+    },
+    "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-04-09-48-45-58069949/scenes_activities_act56side_level_act56side_ex02_level_act56side_ex02.dat": {
+      "url": "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-04-09-48-45-58069949/scenes_activities_act56side_level_act56side_ex02_level_act56side_ex02.dat",
+      "size": 1814809,
+      "fileId": 11133,
+      "fileName": "1422bfa4-4f2f-4fa8-938d-d0a5a057ec68",
+      "path": ""
+    },
+    "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-04-09-48-45-58069949/scenes_activities_act47side_level_act47side_05_level_act47side_05.dat": {
+      "url": "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-04-09-48-45-58069949/scenes_activities_act47side_level_act47side_05_level_act47side_05.dat",
+      "size": 1786719,
+      "fileId": 11088,
+      "fileName": "4c298d17-f0b0-4b0a-b8cc-72ceefc012d8",
+      "path": ""
+    },
+    "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-04-09-48-45-58069949/config_buff_template_holder.95c299.dat": {
+      "url": "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-04-09-48-45-58069949/config_buff_template_holder.95c299.dat",
+      "size": 1772375,
+      "fileId": 37,
+      "fileName": "7333ead0-e2c0-493d-976e-5cee69477141",
+      "path": ""
+    },
+    "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-04-09-48-45-58069949/spritepack_ui_home_act_banner_gacha_h2_0.bfb07c.dat": {
+      "url": "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-04-09-48-45-58069949/spritepack_ui_home_act_banner_gacha_h2_0.bfb07c.dat",
+      "size": 1726694,
+      "fileId": 6665,
+      "fileName": "59ed5c61-c510-47cc-9651-1f50a3b863c9",
+      "path": ""
+    },
+    "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-04-09-48-45-58069949/anon_14609e7758a414df6bdd225470a11f51.dat": {
+      "url": "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-04-09-48-45-58069949/anon_14609e7758a414df6bdd225470a11f51.dat",
+      "size": 1711260,
+      "fileId": 2742,
+      "fileName": "fc6bb947-121c-47ee-91cf-fcbfa49090d0",
+      "path": ""
+    },
+    "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-04-09-48-45-58069949/scenes_activities_act47side_level_act47side_tr01_level_act47side_tr01.dat": {
+      "url": "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-04-09-48-45-58069949/scenes_activities_act47side_level_act47side_tr01_level_act47side_tr01.dat",
+      "size": 1705266,
+      "fileId": 11100,
+      "fileName": "b06c027f-b34b-4ac7-a2e2-cb8aa9c63a94",
+      "path": ""
+    },
+    "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-04-09-48-45-58069949/anon_c85b610fb1baec125c65567d3a269857.dat": {
+      "url": "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-04-09-48-45-58069949/anon_c85b610fb1baec125c65567d3a269857.dat",
+      "size": 1687575,
+      "fileId": 2701,
+      "fileName": "0600eed8-ef24-4bca-aa2d-0f7077aaeeae",
+      "path": ""
+    },
+    "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-04-09-48-45-58069949/scenes_activities_act56side_level_act56side_ex03_level_act56side_ex03.dat": {
+      "url": "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-04-09-48-45-58069949/scenes_activities_act56side_level_act56side_ex03_level_act56side_ex03.dat",
+      "size": 1650054,
+      "fileId": 11134,
+      "fileName": "86d1bc8b-6212-4597-9b4d-354cb9c2b3cc",
+      "path": ""
+    },
+    "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-04-09-48-45-58069949/spritepack_ui_char_avatar_18.165ea0.dat": {
+      "url": "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-04-09-48-45-58069949/spritepack_ui_char_avatar_18.165ea0.dat",
+      "size": 1519370,
+      "fileId": 63,
+      "fileName": "e31763a5-488c-43a7-8d12-f6d405fd2967",
+      "path": ""
+    },
+    "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-04-09-48-45-58069949/scenes_activities_act56side_level_act56side_ex07_level_act56side_ex07.dat": {
+      "url": "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-04-09-48-45-58069949/scenes_activities_act56side_level_act56side_ex07_level_act56side_ex07.dat",
+      "size": 1506514,
+      "fileId": 11138,
+      "fileName": "fc744eca-8c76-46d2-99f6-f2e9b655d5f4",
+      "path": ""
+    },
+    "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-04-09-48-45-58069949/scenes_activities_act56side_level_act56side_ex05_level_act56side_ex05.dat": {
+      "url": "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-04-09-48-45-58069949/scenes_activities_act56side_level_act56side_ex05_level_act56side_ex05.dat",
+      "size": 1491208,
+      "fileId": 11136,
+      "fileName": "e25dab92-2451-46b2-acc0-0172d92c4aeb",
+      "path": ""
+    },
+    "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-04-09-48-45-58069949/spritepack_char_portrait_14.4a53ce.dat": {
+      "url": "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-04-09-48-45-58069949/spritepack_char_portrait_14.4a53ce.dat",
+      "size": 1301838,
+      "fileId": 83,
+      "fileName": "6c6157ca-1850-48a5-b049-1e64f7f8a407",
+      "path": ""
+    },
+    "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-04-09-48-45-58069949/ui_gacha_single_80_0_3.547b7b.dat": {
+      "url": "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-04-09-48-45-58069949/ui_gacha_single_80_0_3.547b7b.dat",
+      "size": 1293487,
+      "fileId": 2850,
+      "fileName": "7c2e84c4-9942-4b32-a749-d3d5c03654ea",
+      "path": ""
+    },
+    "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-04-09-48-45-58069949/arts_maps_map_morpheus_grass_mesh_level_act56side_ex08_grass.ad5a52.dat": {
+      "url": "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-04-09-48-45-58069949/arts_maps_map_morpheus_grass_mesh_level_act56side_ex08_grass.ad5a52.dat",
+      "size": 1228163,
+      "fileId": 6480,
+      "fileName": "4f98b9f7-f625-4fd1-9cee-9555aba9b95f",
+      "path": ""
+    },
+    "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-04-09-48-45-58069949/scenes_activities_act56side_level_act56side_ex01_level_act56side_ex01.dat": {
+      "url": "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-04-09-48-45-58069949/scenes_activities_act56side_level_act56side_ex01_level_act56side_ex01.dat",
+      "size": 1221142,
+      "fileId": 11132,
+      "fileName": "5adfdce9-d8f3-40a6-ba27-ec23b5272e47",
+      "path": ""
+    },
+    "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-04-09-48-45-58069949/ui_gacha_double_80_0_4.122518.dat": {
+      "url": "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-04-09-48-45-58069949/ui_gacha_double_80_0_4.122518.dat",
+      "size": 1201079,
+      "fileId": 2845,
+      "fileName": "0e081021-861e-468d-bcdf-dd47e3b27569",
+      "path": ""
+    },
+    "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-04-09-48-45-58069949/scenes_activities_act56side_level_act56side_ex06_level_act56side_ex06.dat": {
+      "url": "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-04-09-48-45-58069949/scenes_activities_act56side_level_act56side_ex06_level_act56side_ex06.dat",
+      "size": 1155623,
+      "fileId": 11137,
+      "fileName": "e77cfd29-90a9-4e62-954d-73f6d40238ab",
+      "path": ""
+    },
+    "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-04-09-48-45-58069949/anon_c2574d8ae5cd29b5c456630cfaf2de40.dat": {
+      "url": "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-04-09-48-45-58069949/anon_c2574d8ae5cd29b5c456630cfaf2de40.dat",
+      "size": 1123846,
+      "fileId": 2749,
+      "fileName": "b1241e64-3eca-4023-9f81-3dac33e71e17",
+      "path": ""
+    },
+    "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-04-09-48-45-58069949/scenes_activities_act56side_level_act56side_ex05_level_act56side_ex05_lightingdata.dat": {
+      "url": "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-04-09-48-45-58069949/scenes_activities_act56side_level_act56side_ex05_level_act56side_ex05_lightingdata.dat",
+      "size": 1108007,
+      "fileId": 13404,
+      "fileName": "bfad5af2-9041-417c-97a1-992a150300a3",
+      "path": ""
+    },
+    "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-04-09-48-45-58069949/scenes_activities_act56side_level_act56side_ex02_level_act56side_ex02_lightingdata.dat": {
+      "url": "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-04-09-48-45-58069949/scenes_activities_act56side_level_act56side_ex02_level_act56side_ex02_lightingdata.dat",
+      "size": 1093263,
+      "fileId": 13401,
+      "fileName": "56325c0c-6f55-4493-865d-530ab11ff06a",
+      "path": ""
+    },
+    "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-04-09-48-45-58069949/scenes_activities_act56side_level_act56side_ex03_level_act56side_ex03_lightingdata.dat": {
+      "url": "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-04-09-48-45-58069949/scenes_activities_act56side_level_act56side_ex03_level_act56side_ex03_lightingdata.dat",
+      "size": 1078840,
+      "fileId": 13402,
+      "fileName": "0af92c64-c4b9-44b9-a202-4924810eaa8c",
+      "path": ""
+    },
+    "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-04-09-48-45-58069949/battle_prefabs_effects_halo2.1396da.dat": {
+      "url": "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-04-09-48-45-58069949/battle_prefabs_effects_halo2.1396da.dat",
+      "size": 1064691,
+      "fileId": 5387,
+      "fileName": "c6f63590-24f6-446f-aaab-186dcc3e9fc1",
+      "path": ""
+    },
+    "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-04-09-48-45-58069949/scenes_activities_act56side_level_act56side_ex08_level_act56side_ex08.dat": {
+      "url": "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-04-09-48-45-58069949/scenes_activities_act56side_level_act56side_ex08_level_act56side_ex08.dat",
+      "size": 1056868,
+      "fileId": 11139,
+      "fileName": "f0a6c1b6-66ae-4573-bf1e-70c42e4d942d",
+      "path": ""
+    },
+    "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-04-09-48-45-58069949/scenes_activities_act56side_level_act56side_ex06_level_act56side_ex06_lightingdata.dat": {
+      "url": "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-04-09-48-45-58069949/scenes_activities_act56side_level_act56side_ex06_level_act56side_ex06_lightingdata.dat",
+      "size": 1031252,
+      "fileId": 13405,
+      "fileName": "6b7f2257-72ab-4563-9d82-7a6f40cfafb1",
+      "path": ""
+    },
+    "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-04-09-48-45-58069949/scenes_activities_act56side_level_act56side_ex04_level_act56side_ex04_lightingdata.dat": {
+      "url": "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-04-09-48-45-58069949/scenes_activities_act56side_level_act56side_ex04_level_act56side_ex04_lightingdata.dat",
+      "size": 1025529,
+      "fileId": 13403,
+      "fileName": "54af511c-ad5b-4141-bccf-b47c34fcf3c2",
+      "path": ""
+    },
+    "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-04-09-48-45-58069949/scenes_activities_act56side_level_act56side_ex07_level_act56side_ex07_lightingdata.dat": {
+      "url": "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-04-09-48-45-58069949/scenes_activities_act56side_level_act56side_ex07_level_act56side_ex07_lightingdata.dat",
+      "size": 995390,
+      "fileId": 13406,
+      "fileName": "99b4905d-dcb6-4c22-b243-c63f83c335e3",
+      "path": ""
+    },
+    "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-04-09-48-45-58069949/scenes_activities_act56side_level_act56side_ex08_level_act56side_ex08_lightingdata.dat": {
+      "url": "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-04-09-48-45-58069949/scenes_activities_act56side_level_act56side_ex08_level_act56side_ex08_lightingdata.dat",
+      "size": 982324,
+      "fileId": 13407,
+      "fileName": "0b5212ea-7ff5-4999-ac2d-a3b494567dc2",
+      "path": ""
+    },
+    "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-04-09-48-45-58069949/arts_maps_map_morpheus_grass_mesh_level_act56side_ex03_grass.77b2cf.dat": {
+      "url": "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-04-09-48-45-58069949/arts_maps_map_morpheus_grass_mesh_level_act56side_ex03_grass.77b2cf.dat",
+      "size": 963516,
+      "fileId": 6477,
+      "fileName": "52f0992a-7361-4d2c-b5a0-921d9dd06838",
+      "path": ""
+    },
+    "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-04-09-48-45-58069949/scenes_activities_act56side_level_act56side_ex01_level_act56side_ex01_lightingdata.dat": {
+      "url": "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-04-09-48-45-58069949/scenes_activities_act56side_level_act56side_ex01_level_act56side_ex01_lightingdata.dat",
+      "size": 961565,
+      "fileId": 13400,
+      "fileName": "c649f4c1-4250-4422-a562-b1301f335c39",
+      "path": ""
+    },
+    "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-04-09-48-45-58069949/arts_maps_map_morpheus_grass_mesh_level_act56side_ex01_grass.257305.dat": {
+      "url": "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-04-09-48-45-58069949/arts_maps_map_morpheus_grass_mesh_level_act56side_ex01_grass.257305.dat",
+      "size": 961549,
+      "fileId": 6475,
+      "fileName": "765c5679-403d-4f14-a3d2-7d88d794ac9e",
+      "path": ""
+    },
+    "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-04-09-48-45-58069949/arts_maps_map_morpheus_grass_mesh_level_act56side_ex02_grass.a886ac.dat": {
+      "url": "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-04-09-48-45-58069949/arts_maps_map_morpheus_grass_mesh_level_act56side_ex02_grass.a886ac.dat",
+      "size": 927937,
+      "fileId": 6476,
+      "fileName": "d0ece8bb-e498-4857-bb65-b576392c0892",
+      "path": ""
+    },
+    "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-04-09-48-45-58069949/ui_[uc]namecardv2.9515a3.dat": {
+      "url": "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-04-09-48-45-58069949/ui_[uc]namecardv2.9515a3.dat",
+      "size": 917741,
+      "fileId": 3006,
+      "fileName": "d00ec7d6-fe5d-409c-833f-7e5bed9e2c46",
+      "path": ""
+    },
+    "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-04-09-48-45-58069949/arts_maps_map_morpheus_grass_mesh_level_act56side_ex05_grass.ecec6a.dat": {
+      "url": "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-04-09-48-45-58069949/arts_maps_map_morpheus_grass_mesh_level_act56side_ex05_grass.ecec6a.dat",
+      "size": 899364,
+      "fileId": 6478,
+      "fileName": "4d5ae72b-d4f1-4a45-ac10-0bcf68116b25",
+      "path": ""
+    },
+    "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-04-09-48-45-58069949/scenes_activities_act47side_level_act47side_08_level_act47side_08_lightingdata.dat": {
+      "url": "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-04-09-48-45-58069949/scenes_activities_act47side_level_act47side_08_level_act47side_08_lightingdata.dat",
+      "size": 885779,
+      "fileId": 13359,
+      "fileName": "b0012032-18b0-4247-bbf6-9212552caccb",
+      "path": ""
+    },
+    "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-04-09-48-45-58069949/scenes_activities_act47side_level_act47side_ex08_level_act47side_ex08_lightingdata.dat": {
+      "url": "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-04-09-48-45-58069949/scenes_activities_act47side_level_act47side_ex08_level_act47side_ex08_lightingdata.dat",
+      "size": 885612,
+      "fileId": 13367,
+      "fileName": "86ff35c8-8089-47c9-949d-175cd779a3ae",
+      "path": ""
+    },
+    "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-04-09-48-45-58069949/scenes_activities_act47side_level_act47side_ex01_level_act47side_ex01_lightingdata.dat": {
+      "url": "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-04-09-48-45-58069949/scenes_activities_act47side_level_act47side_ex01_level_act47side_ex01_lightingdata.dat",
+      "size": 882987,
+      "fileId": 13360,
+      "fileName": "7ed0a289-ba07-449f-bfc2-33bf69963240",
+      "path": ""
+    },
+    "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-04-09-48-45-58069949/scenes_activities_act47side_level_act47side_06_level_act47side_06_lightingdata.dat": {
+      "url": "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-04-09-48-45-58069949/scenes_activities_act47side_level_act47side_06_level_act47side_06_lightingdata.dat",
+      "size": 881075,
+      "fileId": 13357,
+      "fileName": "29535728-88ca-4208-b132-10cf6efdcfb4",
+      "path": ""
+    },
+    "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-04-09-48-45-58069949/scenes_activities_act47side_level_act47side_ex03_level_act47side_ex03_lightingdata.dat": {
+      "url": "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-04-09-48-45-58069949/scenes_activities_act47side_level_act47side_ex03_level_act47side_ex03_lightingdata.dat",
+      "size": 875608,
+      "fileId": 13362,
+      "fileName": "41859dad-da7b-4d9c-9ae8-dbf09f8374ef",
+      "path": ""
+    },
+    "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-04-09-48-45-58069949/scenes_activities_act47side_level_act47side_ex06_level_act47side_ex06_lightingdata.dat": {
+      "url": "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-04-09-48-45-58069949/scenes_activities_act47side_level_act47side_ex06_level_act47side_ex06_lightingdata.dat",
+      "size": 875535,
+      "fileId": 13365,
+      "fileName": "2907cf8d-9804-437c-84f4-9902e4964cb8",
+      "path": ""
+    },
+    "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-04-09-48-45-58069949/scenes_activities_act47side_level_act47side_ex07_level_act47side_ex07_lightingdata.dat": {
+      "url": "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-04-09-48-45-58069949/scenes_activities_act47side_level_act47side_ex07_level_act47side_ex07_lightingdata.dat",
+      "size": 874885,
+      "fileId": 13366,
+      "fileName": "e16aaae4-2f19-4518-821e-c40ea3d447d4",
+      "path": ""
+    },
+    "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-04-09-48-45-58069949/arts_maps_map_morpheus_grass_mesh_level_act56side_ex06_grass.4e658a.dat": {
+      "url": "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-04-09-48-45-58069949/arts_maps_map_morpheus_grass_mesh_level_act56side_ex06_grass.4e658a.dat",
+      "size": 868316,
+      "fileId": 6479,
+      "fileName": "16c58258-d304-49ca-90cd-7e5980be30c1",
+      "path": ""
+    },
+    "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-04-09-48-45-58069949/scenes_activities_act47side_level_act47side_04_level_act47side_04_lightingdata.dat": {
+      "url": "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-04-09-48-45-58069949/scenes_activities_act47side_level_act47side_04_level_act47side_04_lightingdata.dat",
+      "size": 860695,
+      "fileId": 13355,
+      "fileName": "5cb6c259-d2bf-4dc2-8183-62a6f0fb66da",
+      "path": ""
+    },
+    "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-04-09-48-45-58069949/scenes_activities_act47side_level_act47side_ex04_level_act47side_ex04_lightingdata.dat": {
+      "url": "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-04-09-48-45-58069949/scenes_activities_act47side_level_act47side_ex04_level_act47side_ex04_lightingdata.dat",
+      "size": 852836,
+      "fileId": 13363,
+      "fileName": "1fa4cf93-ca0e-40f6-9a2d-61c44462f0c3",
+      "path": ""
+    },
+    "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-04-09-48-45-58069949/scenes_activities_act47side_level_act47side_ex02_level_act47side_ex02_lightingdata.dat": {
+      "url": "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-04-09-48-45-58069949/scenes_activities_act47side_level_act47side_ex02_level_act47side_ex02_lightingdata.dat",
+      "size": 851615,
+      "fileId": 13361,
+      "fileName": "ebacdd7c-f129-4e62-8652-56f8f7d2b869",
+      "path": ""
+    },
+    "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-04-09-48-45-58069949/scenes_activities_act47side_level_act47side_ex05_level_act47side_ex05_lightingdata.dat": {
+      "url": "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-04-09-48-45-58069949/scenes_activities_act47side_level_act47side_ex05_level_act47side_ex05_lightingdata.dat",
+      "size": 848037,
+      "fileId": 13364,
+      "fileName": "4bb92f82-2402-4104-a647-f7896afb4cac",
+      "path": ""
+    },
+    "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-04-09-48-45-58069949/scenes_activities_act47side_level_act47side_03_level_act47side_03_lightingdata.dat": {
+      "url": "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-04-09-48-45-58069949/scenes_activities_act47side_level_act47side_03_level_act47side_03_lightingdata.dat",
+      "size": 841647,
+      "fileId": 13354,
+      "fileName": "59edf389-10d4-4899-b6ae-e96a6ae65cdb",
+      "path": ""
+    },
+    "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-04-09-48-45-58069949/scenes_activities_act47side_level_act47side_02_level_act47side_02_lightingdata.dat": {
+      "url": "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-04-09-48-45-58069949/scenes_activities_act47side_level_act47side_02_level_act47side_02_lightingdata.dat",
+      "size": 836867,
+      "fileId": 13353,
+      "fileName": "c8dae9a3-a613-4c72-9ad9-4b18e365e9fe",
+      "path": ""
+    },
+    "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-04-09-48-45-58069949/scenes_activities_act47side_level_act47side_tr01_level_act47side_tr01_lightingdata.dat": {
+      "url": "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-04-09-48-45-58069949/scenes_activities_act47side_level_act47side_tr01_level_act47side_tr01_lightingdata.dat",
+      "size": 830994,
+      "fileId": 13368,
+      "fileName": "99eeac67-79b0-43d8-9c8b-1c1b120b2b5c",
+      "path": ""
+    },
+    "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-04-09-48-45-58069949/scenes_activities_act47side_level_act47side_01_level_act47side_01_lightingdata.dat": {
+      "url": "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-04-09-48-45-58069949/scenes_activities_act47side_level_act47side_01_level_act47side_01_lightingdata.dat",
+      "size": 829445,
+      "fileId": 13352,
+      "fileName": "06318a4b-2e97-48bf-b781-744c1adc5e36",
+      "path": ""
+    },
+    "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-04-09-48-45-58069949/scenes_activities_act47side_level_act47side_05_level_act47side_05_lightingdata.dat": {
+      "url": "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-04-09-48-45-58069949/scenes_activities_act47side_level_act47side_05_level_act47side_05_lightingdata.dat",
+      "size": 826613,
+      "fileId": 13356,
+      "fileName": "f9c34174-2241-4c97-8347-2d86dd2c60d4",
+      "path": ""
+    },
+    "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-04-09-48-45-58069949/scenes_activities_act47side_level_act47side_07_level_act47side_07_lightingdata.dat": {
+      "url": "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-04-09-48-45-58069949/scenes_activities_act47side_level_act47side_07_level_act47side_07_lightingdata.dat",
+      "size": 808638,
+      "fileId": 13358,
+      "fileName": "a008947b-41c7-4b94-9986-855d0b665679",
+      "path": ""
+    },
+    "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-04-09-48-45-58069949/scenes_activities_act56side_level_act56side_ex04_level_act56side_ex04.dat": {
+      "url": "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-04-09-48-45-58069949/scenes_activities_act56side_level_act56side_ex04_level_act56side_ex04.dat",
+      "size": 792851,
+      "fileId": 11135,
+      "fileName": "c990418b-f1bb-4e84-9eb8-958e10a28c32",
+      "path": ""
+    },
+    "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-04-09-48-45-58069949/arts_ui_item_icons_8.d8a5a8.dat": {
+      "url": "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-04-09-48-45-58069949/arts_ui_item_icons_8.d8a5a8.dat",
+      "size": 783162,
+      "fileId": 4080,
+      "fileName": "953a3c24-5f7f-4646-ad00-461859134af3",
+      "path": ""
+    },
+    "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-04-09-48-45-58069949/battle_prefabs_effects_kalts2.d957a2.dat": {
+      "url": "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-04-09-48-45-58069949/battle_prefabs_effects_kalts2.d957a2.dat",
+      "size": 752572,
+      "fileId": 5436,
+      "fileName": "1881c53d-13fc-4eff-bef8-da59c736e2ec",
+      "path": ""
+    },
+    "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-04-09-48-45-58069949/arts_ui_stage_[uc]homeentry.96a61d.dat": {
+      "url": "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-04-09-48-45-58069949/arts_ui_stage_[uc]homeentry.96a61d.dat",
+      "size": 716162,
+      "fileId": 7192,
+      "fileName": "e476ee4a-d205-49ae-b356-666a2c4cca8f",
+      "path": ""
+    },
+    "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-04-09-48-45-58069949/spritepack_arts_shop_skin_portrait_15.fe0e92.dat": {
+      "url": "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-04-09-48-45-58069949/spritepack_arts_shop_skin_portrait_15.fe0e92.dat",
+      "size": 680266,
+      "fileId": 116,
+      "fileName": "e9edb55b-4bad-41fc-9b0b-9ae45e79b10c",
+      "path": ""
+    },
+    "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-04-09-48-45-58069949/battle_prefabs_effects_archet.b5d481.dat": {
+      "url": "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-04-09-48-45-58069949/battle_prefabs_effects_archet.b5d481.dat",
+      "size": 640003,
+      "fileId": 5175,
+      "fileName": "5ca0310c-9633-4098-8dfe-30839f574c0e",
+      "path": ""
+    },
+    "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-04-09-48-45-58069949/arts_ui_stage_mappreview_h2_act56side_a_0.9c3452.dat": {
+      "url": "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-04-09-48-45-58069949/arts_ui_stage_mappreview_h2_act56side_a_0.9c3452.dat",
+      "size": 587755,
+      "fileId": 6958,
+      "fileName": "286ee041-b7ee-4b78-bb62-2353699f3747",
+      "path": ""
+    },
+    "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-04-09-48-45-58069949/arts_ui_stage_mappreview_h2_act47side_a_0.7b6200.dat": {
+      "url": "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-04-09-48-45-58069949/arts_ui_stage_mappreview_h2_act47side_a_0.7b6200.dat",
+      "size": 572818,
+      "fileId": 6933,
+      "fileName": "f75a16a6-17f4-4ffb-b156-ff6c3842664b",
+      "path": ""
+    },
+    "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-04-09-48-45-58069949/spritepack_ui_zone_home_theme_act47sre.1e8502.dat": {
+      "url": "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-04-09-48-45-58069949/spritepack_ui_zone_home_theme_act47sre.1e8502.dat",
+      "size": 565912,
+      "fileId": 6785,
+      "fileName": "25db38f0-c72b-47ba-b7d3-4dad988a9070",
+      "path": ""
+    },
+    "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-04-09-48-45-58069949/arts_ui_stage_mappreview_h2_act47side_1_0.758896.dat": {
+      "url": "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-04-09-48-45-58069949/arts_ui_stage_mappreview_h2_act47side_1_0.758896.dat",
+      "size": 508956,
+      "fileId": 6932,
+      "fileName": "80d5c232-b613-4848-94cb-84203cd06fdf",
+      "path": ""
+    },
+    "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-04-09-48-45-58069949/refs_fx_texture_pattern.1186cc.dat": {
+      "url": "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-04-09-48-45-58069949/refs_fx_texture_pattern.1186cc.dat",
+      "size": 437648,
+      "fileId": 16027,
+      "fileName": "384a7a77-72b2-4a70-ad9a-071f56ffeb1e",
+      "path": ""
+    },
+    "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-04-09-48-45-58069949/anon_750aa32fc2607b8d53d3a54666a752d9.dat": {
+      "url": "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-04-09-48-45-58069949/anon_750aa32fc2607b8d53d3a54666a752d9.dat",
+      "size": 392444,
+      "fileId": 2740,
+      "fileName": "028049ef-c602-4ea6-99fe-835840a2ef56",
+      "path": ""
+    },
+    "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-04-09-48-45-58069949/arts_shop_recommendshopgroup_tag_1245.aaeae5.dat": {
+      "url": "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-04-09-48-45-58069949/arts_shop_recommendshopgroup_tag_1245.aaeae5.dat",
+      "size": 379783,
+      "fileId": 4281,
+      "fileName": "a8812c97-991d-425a-9131-aa66e666b842",
+      "path": ""
+    },
+    "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-04-09-48-45-58069949/anon_b26bd2f4e86dafc7804309f719c9a396.dat": {
+      "url": "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-04-09-48-45-58069949/anon_b26bd2f4e86dafc7804309f719c9a396.dat",
+      "size": 373054,
+      "fileId": 2747,
+      "fileName": "47d7ff2f-4840-4010-8d84-16e40bb3623e",
+      "path": ""
+    },
+    "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-04-09-48-45-58069949/battle_prefabs_effects_skybx.78804b.dat": {
+      "url": "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-04-09-48-45-58069949/battle_prefabs_effects_skybx.78804b.dat",
+      "size": 361441,
+      "fileId": 5632,
+      "fileName": "3d813cb7-70ac-46c1-8d8e-9b64ea70c3cb",
+      "path": ""
+    },
+    "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-04-09-48-45-58069949/anon_7639fa78f00f920c448c2d8b34daedb8.dat": {
+      "url": "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-04-09-48-45-58069949/anon_7639fa78f00f920c448c2d8b34daedb8.dat",
+      "size": 320046,
+      "fileId": 2733,
+      "fileName": "72bbf599-8b13-4363-be98-3d86870394e0",
+      "path": ""
+    },
+    "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-04-09-48-45-58069949/anon_8867015a20883a6cd52366fda3c0a397.dat": {
+      "url": "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-04-09-48-45-58069949/anon_8867015a20883a6cd52366fda3c0a397.dat",
+      "size": 287852,
+      "fileId": 2731,
+      "fileName": "c06b6857-67fe-49b9-8889-44cc324439bd",
+      "path": ""
+    },
+    "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-04-09-48-45-58069949/audio_custom_se_act47side.3ca6a6.dat": {
+      "url": "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-04-09-48-45-58069949/audio_custom_se_act47side.3ca6a6.dat",
+      "size": 256656,
+      "fileId": 7244,
+      "fileName": "11d82ecf-3be3-4780-bbf7-6262ccfa5598",
+      "path": ""
+    },
+    "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-04-09-48-45-58069949/anon_18665a97d56be11027294e629f9695a1.dat": {
+      "url": "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-04-09-48-45-58069949/anon_18665a97d56be11027294e629f9695a1.dat",
+      "size": 218019,
+      "fileId": 2745,
+      "fileName": "b1d8f6bd-739a-4025-a040-e6f4441d2cc6",
+      "path": ""
+    },
+    "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-04-09-48-45-58069949/arts_shop_recommendshopgroup_tag_1256.030350.dat": {
+      "url": "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-04-09-48-45-58069949/arts_shop_recommendshopgroup_tag_1256.030350.dat",
+      "size": 170133,
+      "fileId": 4285,
+      "fileName": "81f4ba39-57cf-4edc-8147-682ac9cfbfa9",
+      "path": ""
+    },
+    "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-04-09-48-45-58069949/anon_767dbfb62ed8c9ad61ccea4421376370.dat": {
+      "url": "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-04-09-48-45-58069949/anon_767dbfb62ed8c9ad61ccea4421376370.dat",
+      "size": 112537,
+      "fileId": 2751,
+      "fileName": "7b1cb2a6-6784-4d1f-aaf7-314f81727e74",
+      "path": ""
+    },
+    "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-04-09-48-45-58069949/anon_6f4e01efe79671a53a385ecc84019b94.dat": {
+      "url": "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-04-09-48-45-58069949/anon_6f4e01efe79671a53a385ecc84019b94.dat",
+      "size": 75211,
+      "fileId": 2716,
+      "fileName": "a3d89ed6-dde0-4cef-bb12-0d9e30fb8f8a",
+      "path": ""
+    },
+    "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-04-09-48-45-58069949/anon_a27f043431ad754a1c5ef4f638f5af3d.dat": {
+      "url": "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-04-09-48-45-58069949/anon_a27f043431ad754a1c5ef4f638f5af3d.dat",
+      "size": 53341,
+      "fileId": 2724,
+      "fileName": "bddc2631-52a2-4244-8e48-7e24384cb948",
+      "path": ""
+    },
+    "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-04-09-48-45-58069949/anon_2fa0554b708e86009d2681efd0500cd5.dat": {
+      "url": "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-04-09-48-45-58069949/anon_2fa0554b708e86009d2681efd0500cd5.dat",
+      "size": 50949,
+      "fileId": 6123,
+      "fileName": "d7d4597a-a76e-49ac-adca-35d5ad9e2edf",
+      "path": ""
+    },
+    "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-04-09-48-45-58069949/arts_charavatars_avatar_hub.ef6cea.dat": {
+      "url": "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-04-09-48-45-58069949/arts_charavatars_avatar_hub.ef6cea.dat",
+      "size": 38584,
+      "fileId": 62,
+      "fileName": "5052508a-16bb-467d-928b-e0f7972e5e3b",
+      "path": ""
+    },
+    "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-04-09-48-45-58069949/config_common.eb6550.dat": {
+      "url": "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-04-09-48-45-58069949/config_common.eb6550.dat",
+      "size": 34767,
+      "fileId": 36,
+      "fileName": "e1619ec0-4bd7-4ed8-a662-bb0dedf7b1fc",
+      "path": ""
+    },
+    "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-04-09-48-45-58069949/anon_49139f20cbb96d2bb9b6f2d774d23581.dat": {
+      "url": "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-04-09-48-45-58069949/anon_49139f20cbb96d2bb9b6f2d774d23581.dat",
+      "size": 32787,
+      "fileId": 2758,
+      "fileName": "9903b5b2-e428-4f5c-8a56-d87806b0ca02",
+      "path": ""
+    },
+    "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-04-09-48-45-58069949/anon_ee2a572b4c44a7ac9ae4f3359bb45771.dat": {
+      "url": "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-04-09-48-45-58069949/anon_ee2a572b4c44a7ac9ae4f3359bb45771.dat",
+      "size": 22738,
+      "fileId": 2725,
+      "fileName": "8b4d2de8-7a23-466e-b57c-5d4346bc0a4d",
+      "path": ""
+    },
+    "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-04-09-48-45-58069949/arts_charportraits_portraits_hub.618f1c.dat": {
+      "url": "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-04-09-48-45-58069949/arts_charportraits_portraits_hub.618f1c.dat",
+      "size": 21150,
+      "fileId": 85,
+      "fileName": "cba7f7cc-2752-42d5-ae1e-851ea7bf77a8",
+      "path": ""
+    },
+    "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-04-09-48-45-58069949/arts_items_icons_icon_hub.1212ad.dat": {
+      "url": "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-04-09-48-45-58069949/arts_items_icons_icon_hub.1212ad.dat",
+      "size": 19221,
+      "fileId": 4081,
+      "fileName": "5e4211d6-eba4-439c-a1a6-d9127a9052e7",
+      "path": ""
+    },
+    "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-04-09-48-45-58069949/anon_2b875078d0461ee7c8cdd9b5b2c46b05.dat": {
+      "url": "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-04-09-48-45-58069949/anon_2b875078d0461ee7c8cdd9b5b2c46b05.dat",
+      "size": 17435,
+      "fileId": 2739,
+      "fileName": "677b47dd-fc16-468b-a722-6d2d73dc9bf0",
+      "path": ""
+    },
+    "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-04-09-48-45-58069949/scenes_lightingsettings_lighting_settings.dat": {
+      "url": "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-04-09-48-45-58069949/scenes_lightingsettings_lighting_settings.dat",
+      "size": 15884,
+      "fileId": 6173,
+      "fileName": "5a44c83b-239e-463c-ae26-db7262bcb7e7",
+      "path": ""
+    },
+    "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-04-09-48-45-58069949/arts_shopskinportraits_portrait_hub.151b3f.dat": {
+      "url": "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-04-09-48-45-58069949/arts_shopskinportraits_portrait_hub.151b3f.dat",
+      "size": 11242,
+      "fileId": 123,
+      "fileName": "f6e6d0bc-f8b9-4dcb-9c12-a9535717b068",
+      "path": ""
+    },
+    "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-04-09-48-45-58069949/arts_ui_playeravatar_pic_hub.20d749.dat": {
+      "url": "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-04-09-48-45-58069949/arts_ui_playeravatar_pic_hub.20d749.dat",
+      "size": 3631,
+      "fileId": 4332,
+      "fileName": "0507f592-0420-494a-809f-60d45d477d14",
+      "path": ""
+    },
+    "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-04-09-48-45-58069949/arts_ui_homebanners_shop_banner_hub.90a198.dat": {
+      "url": "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-04-09-48-45-58069949/arts_ui_homebanners_shop_banner_hub.90a198.dat",
+      "size": 3057,
+      "fileId": 6666,
+      "fileName": "cde6d2e7-826f-4eee-8982-e87351543c2a",
+      "path": ""
+    },
+    "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-04-09-48-45-58069949/arts_ui_stage_hometheme_theme_hub.538168.dat": {
+      "url": "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-04-09-48-45-58069949/arts_ui_stage_hometheme_theme_hub.538168.dat",
+      "size": 2586,
+      "fileId": 6818,
+      "fileName": "f2694e28-e2b0-4317-a841-e671090de045",
+      "path": ""
+    },
+    "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-04-09-48-45-58069949/arts_ui_homebanners_gacha_banner_hub.192518.dat": {
+      "url": "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-04-09-48-45-58069949/arts_ui_homebanners_gacha_banner_hub.192518.dat",
+      "size": 2488,
+      "fileId": 6664,
+      "fileName": "0e3657ff-1e15-470c-85ca-7465e1b8100c",
+      "path": ""
+    },
+    "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-04-09-48-45-58069949/anon_ffe37f1a6da99fe2878e899af667efd0.dat": {
+      "url": "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-04-09-48-45-58069949/anon_ffe37f1a6da99fe2878e899af667efd0.dat",
+      "size": 1418,
+      "fileId": 2720,
+      "fileName": "8c9e90ed-15b6-4487-b4c6-48b474bed2c8",
+      "path": ""
+    }
+  }
+}
