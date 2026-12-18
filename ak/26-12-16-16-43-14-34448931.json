@@ -1,0 +1,40 @@
+{
+  "downloadType": 0,
+  "downloadData": {
+    "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-16-16-43-14-34448931/7762de64a77f701e273dc9617fe311c3.dat": {
+      "url": "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-16-16-43-14-34448931/7762de64a77f701e273dc9617fe311c3.dat",
+      "size": 3859559,
+      "fileId": 1,
+      "fileName": "7adcc6ca-7456-4846-9a41-20aeeaefab28",
+      "path": ""
+    },
+    "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-16-16-43-14-34448931/anon_608339a9f668cd430bb0aacb42b6f8cd.dat": {
+      "url": "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-16-16-43-14-34448931/anon_608339a9f668cd430bb0aacb42b6f8cd.dat",
+      "size": 1319679,
+      "fileId": 2761,
+      "fileName": "c911773f-9a82-48f6-ad76-49c86ac10974",
+      "path": ""
+    },
+    "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-16-16-43-14-34448931/anon_e700ee69ab69db073fc2bfe3c696c020.dat": {
+      "url": "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-16-16-43-14-34448931/anon_e700ee69ab69db073fc2bfe3c696c020.dat",
+      "size": 2077096,
+      "fileId": 2694,
+      "fileName": "802662f7-3652-49bd-9163-b2f67ac7f452",
+      "path": ""
+    },
+    "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-16-16-43-14-34448931/config_buff_template_holder.47171a.dat": {
+      "url": "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-16-16-43-14-34448931/config_buff_template_holder.47171a.dat",
+      "size": 1774044,
+      "fileId": 37,
+      "fileName": "997db2d2-9ac6-454e-98a3-0c3aabd1e968",
+      "path": ""
+    },
+    "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-16-16-43-14-34448931/battle_enm_pfb_29.7da3f1.dat": {
+      "url": "https://ak.hycdn.cn/assetbundle/official/Android/assets/26-12-16-16-43-14-34448931/battle_enm_pfb_29.7da3f1.dat",
+      "size": 325959,
+      "fileId": 5762,
+      "fileName": "290b97d2-6f54-490f-8471-7ef1b0a717da",
+      "path": ""
+    }
+  }
+}
